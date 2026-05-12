@@ -26,11 +26,10 @@ I transform raw data into actionable business insights using data analysis, visu
 * 📍 Based in India
 
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=sainimona034-star&limit=5&theme=dark&combine_all_yearly_contributions=true)
+
 
 ---
-[![](https://komarev.com/ghpvc/?username=sainimona034-star&icon=0&color=0)](https://visitcount.itsvg.in)
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
