@@ -3,7 +3,7 @@
 </p>
 
 ---
-<h1 align="center">Hi 👋, I'm Mona saini</h1>
+<h1 align="center">Hi 👋, I'm Mona Saini</h1>
 
 <h3 align="center">
 Aspiring Data Analyst | Python | SQL | Excel | Power BI | Tableau | Data Visualization
